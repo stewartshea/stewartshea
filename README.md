@@ -52,16 +52,16 @@ Currently working with: Kubernetes (GKE), Terraform, Crossplane, FluxCD, GitHub 
 ## Recent Contributions
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#200](https://github.com/runwhen-contrib/codecollection-registry/issues/200) in [runwhen-contrib/codecollection-registry](https://github.com/runwhen-contrib/codecollection-registry)
-2. 💪 Opened PR [#198](https://github.com/runwhen-contrib/codecollection-registry/pull/198) in [runwhen-contrib/codecollection-registry](https://github.com/runwhen-contrib/codecollection-registry)
-3. 🎉 Merged PR [#102](https://github.com/runwhen-contrib/helm-charts/pull/102) in [runwhen-contrib/helm-charts](https://github.com/runwhen-contrib/helm-charts)
-4. 💪 Opened PR [#102](https://github.com/runwhen-contrib/helm-charts/pull/102) in [runwhen-contrib/helm-charts](https://github.com/runwhen-contrib/helm-charts)
-5. 🔒 Closed issue [#69](https://github.com/stewartshea/nido/issues/69) in [stewartshea/nido](https://github.com/stewartshea/nido)
-6. 🎉 Merged PR [#98](https://github.com/stewartshea/nido/pull/98) in [stewartshea/nido](https://github.com/stewartshea/nido)
-7. 💪 Opened PR [#98](https://github.com/stewartshea/nido/pull/98) in [stewartshea/nido](https://github.com/stewartshea/nido)
-8. 🎉 Merged PR [#97](https://github.com/stewartshea/nido/pull/97) in [stewartshea/nido](https://github.com/stewartshea/nido)
-9. 💪 Opened PR [#97](https://github.com/stewartshea/nido/pull/97) in [stewartshea/nido](https://github.com/stewartshea/nido)
-10. 🎉 Merged PR [#48](https://github.com/runwhen-contrib/runwhen-plugins/pull/48) in [runwhen-contrib/runwhen-plugins](https://github.com/runwhen-contrib/runwhen-plugins)
+1. 🎉 Merged PR [#105](https://github.com/stewartshea/nido/pull/105) in [stewartshea/nido](https://github.com/stewartshea/nido)
+2. 🔒 Closed issue [#99](https://github.com/stewartshea/nido/issues/99) in [stewartshea/nido](https://github.com/stewartshea/nido)
+3. 🔒 Closed issue [#102](https://github.com/stewartshea/nido/issues/102) in [stewartshea/nido](https://github.com/stewartshea/nido)
+4. 🔒 Closed issue [#106](https://github.com/stewartshea/nido/issues/106) in [stewartshea/nido](https://github.com/stewartshea/nido)
+5. 🎉 Merged PR [#111](https://github.com/stewartshea/nido/pull/111) in [stewartshea/nido](https://github.com/stewartshea/nido)
+6. 🎉 Merged PR [#112](https://github.com/stewartshea/nido/pull/112) in [stewartshea/nido](https://github.com/stewartshea/nido)
+7. 💪 Opened PR [#112](https://github.com/stewartshea/nido/pull/112) in [stewartshea/nido](https://github.com/stewartshea/nido)
+8. 💪 Opened PR [#111](https://github.com/stewartshea/nido/pull/111) in [stewartshea/nido](https://github.com/stewartshea/nido)
+9. 🎉 Merged PR [#107](https://github.com/stewartshea/nido/pull/107) in [stewartshea/nido](https://github.com/stewartshea/nido)
+10. ℹ️ Labeled issue [#109](https://github.com/stewartshea/nido/issues/109) in [stewartshea/nido](https://github.com/stewartshea/nido)
 <!--END_SECTION:activity-->
 
 ![OSS Contributions](https://oss-contribution-graph.vercel.app/api/graph?username=stewartshea&auto=true&months=12&exclude=stewartshea)
