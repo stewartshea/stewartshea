@@ -52,16 +52,16 @@ Currently working with: Kubernetes (GKE), Terraform, Crossplane, FluxCD, GitHub 
 ## Recent Contributions
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#4](https://github.com/stewartshea/criblist/pull/4) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
-2. 🔒 Closed issue [#2](https://github.com/stewartshea/criblist/issues/2) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
-3. 💪 Opened PR [#4](https://github.com/stewartshea/criblist/pull/4) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
-4. 🎉 Merged PR [#3](https://github.com/stewartshea/criblist/pull/3) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
-5. 🎉 Merged PR [#1](https://github.com/stewartshea/criblist/pull/1) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
-6. 💪 Opened PR [#3](https://github.com/stewartshea/criblist/pull/3) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
-7. ℹ️ Labeled issue [#2](https://github.com/stewartshea/criblist/issues/2) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
-8. ℹ️ Labeled issue [#2](https://github.com/stewartshea/criblist/issues/2) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
-9. ℹ️ Labeled issue [#2](https://github.com/stewartshea/criblist/issues/2) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
-10. ❗ Opened issue [#2](https://github.com/stewartshea/criblist/issues/2) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
+1. 🎉 Merged PR [#18](https://github.com/stewartshea/criblist/pull/18) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
+2. 💪 Opened PR [#18](https://github.com/stewartshea/criblist/pull/18) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
+3. 🎉 Merged PR [#17](https://github.com/stewartshea/criblist/pull/17) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
+4. 🎉 Merged PR [#15](https://github.com/stewartshea/criblist/pull/15) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
+5. 💪 Opened PR [#17](https://github.com/stewartshea/criblist/pull/17) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
+6. ❗ Opened issue [#16](https://github.com/stewartshea/criblist/issues/16) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
+7. ℹ️ Labeled issue [#16](https://github.com/stewartshea/criblist/issues/16) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
+8. 💪 Opened PR [#15](https://github.com/stewartshea/criblist/pull/15) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
+9. 🎉 Merged PR [#14](https://github.com/stewartshea/criblist/pull/14) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
+10. 🔒 Closed issue [#12](https://github.com/stewartshea/criblist/issues/12) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
 <!--END_SECTION:activity-->
 
 ![OSS Contributions](https://oss-contribution-graph.vercel.app/api/graph?username=stewartshea&auto=true&months=12&exclude=stewartshea)
