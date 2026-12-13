@@ -52,14 +52,14 @@ Currently working with: Kubernetes (GKE), Terraform, Crossplane, FluxCD, GitHub 
 ## Recent Contributions
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#28](https://github.com/stewartshea/criblist/issues/28) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
-2. 🔒 Closed issue [#22](https://github.com/stewartshea/criblist/issues/22) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
-3. 🎉 Merged PR [#21](https://github.com/stewartshea/criblist/pull/21) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
-4. 💪 Opened PR [#21](https://github.com/stewartshea/criblist/pull/21) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
-5. 🔒 Closed issue [#19](https://github.com/stewartshea/criblist/issues/19) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
-6. 🎉 Merged PR [#20](https://github.com/stewartshea/criblist/pull/20) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
-7. 💪 Opened PR [#20](https://github.com/stewartshea/criblist/pull/20) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
-8. ℹ️ Labeled issue [#19](https://github.com/stewartshea/criblist/issues/19) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
+1. 🔒 Closed issue [#30](https://github.com/stewartshea/criblist/issues/30) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
+2. 🔒 Closed issue [#28](https://github.com/stewartshea/criblist/issues/28) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
+3. 🔒 Closed issue [#22](https://github.com/stewartshea/criblist/issues/22) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
+4. 🎉 Merged PR [#21](https://github.com/stewartshea/criblist/pull/21) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
+5. 💪 Opened PR [#21](https://github.com/stewartshea/criblist/pull/21) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
+6. 🔒 Closed issue [#19](https://github.com/stewartshea/criblist/issues/19) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
+7. 🎉 Merged PR [#20](https://github.com/stewartshea/criblist/pull/20) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
+8. 💪 Opened PR [#20](https://github.com/stewartshea/criblist/pull/20) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
 9. ℹ️ Labeled issue [#19](https://github.com/stewartshea/criblist/issues/19) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
 10. ℹ️ Labeled issue [#19](https://github.com/stewartshea/criblist/issues/19) in [stewartshea/criblist](https://github.com/stewartshea/criblist)
 <!--END_SECTION:activity-->
