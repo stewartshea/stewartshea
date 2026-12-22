@@ -52,16 +52,16 @@ Currently working with: Kubernetes (GKE), Terraform, Crossplane, FluxCD, GitHub 
 ## Recent Contributions
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#133](https://github.com/ourcrib/cribtracker/issues/133) in [ourcrib/cribtracker](https://github.com/ourcrib/cribtracker)
-2. 🎉 Merged PR [#129](https://github.com/ourcrib/cribtracker/pull/129) in [ourcrib/cribtracker](https://github.com/ourcrib/cribtracker)
-3. 🎉 Merged PR [#44](https://github.com/ourcrib/criblist/pull/44) in [ourcrib/criblist](https://github.com/ourcrib/criblist)
-4. 🔒 Closed issue [#128](https://github.com/ourcrib/cribtracker/issues/128) in [ourcrib/cribtracker](https://github.com/ourcrib/cribtracker)
-5. 🔒 Closed issue [#127](https://github.com/ourcrib/cribtracker/issues/127) in [ourcrib/cribtracker](https://github.com/ourcrib/cribtracker)
-6. 🔒 Closed issue [#126](https://github.com/ourcrib/cribtracker/issues/126) in [ourcrib/cribtracker](https://github.com/ourcrib/cribtracker)
-7. 💪 Opened PR [#129](https://github.com/ourcrib/cribtracker/pull/129) in [ourcrib/cribtracker](https://github.com/ourcrib/cribtracker)
-8. 💪 Opened PR [#44](https://github.com/ourcrib/criblist/pull/44) in [ourcrib/criblist](https://github.com/ourcrib/criblist)
-9. 🔒 Closed issue [#36](https://github.com/ourcrib/criblist/issues/36) in [ourcrib/criblist](https://github.com/ourcrib/criblist)
-10. 🎉 Merged PR [#124](https://github.com/ourcrib/cribtracker/pull/124) in [ourcrib/cribtracker](https://github.com/ourcrib/cribtracker)
+1. 🔒 Closed issue [#45](https://github.com/ourcrib/criblist/issues/45) in [ourcrib/criblist](https://github.com/ourcrib/criblist)
+2. 🔒 Closed issue [#133](https://github.com/ourcrib/cribtracker/issues/133) in [ourcrib/cribtracker](https://github.com/ourcrib/cribtracker)
+3. 🎉 Merged PR [#129](https://github.com/ourcrib/cribtracker/pull/129) in [ourcrib/cribtracker](https://github.com/ourcrib/cribtracker)
+4. 🎉 Merged PR [#44](https://github.com/ourcrib/criblist/pull/44) in [ourcrib/criblist](https://github.com/ourcrib/criblist)
+5. 🔒 Closed issue [#128](https://github.com/ourcrib/cribtracker/issues/128) in [ourcrib/cribtracker](https://github.com/ourcrib/cribtracker)
+6. 🔒 Closed issue [#127](https://github.com/ourcrib/cribtracker/issues/127) in [ourcrib/cribtracker](https://github.com/ourcrib/cribtracker)
+7. 🔒 Closed issue [#126](https://github.com/ourcrib/cribtracker/issues/126) in [ourcrib/cribtracker](https://github.com/ourcrib/cribtracker)
+8. 💪 Opened PR [#129](https://github.com/ourcrib/cribtracker/pull/129) in [ourcrib/cribtracker](https://github.com/ourcrib/cribtracker)
+9. 💪 Opened PR [#44](https://github.com/ourcrib/criblist/pull/44) in [ourcrib/criblist](https://github.com/ourcrib/criblist)
+10. 🔒 Closed issue [#36](https://github.com/ourcrib/criblist/issues/36) in [ourcrib/criblist](https://github.com/ourcrib/criblist)
 <!--END_SECTION:activity-->
 
 ![OSS Contributions](https://oss-contribution-graph.vercel.app/api/graph?username=stewartshea&auto=true&months=12&exclude=stewartshea)
